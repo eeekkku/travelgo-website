@@ -1,4 +1,6 @@
 # TravelGo — Travel Website
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-2ea44f?style=for-the-badge&logo=github)](https://eeekkku.github.io/travelgo-website/)
+
 
 A responsive, five-page travel agency website created as an academic frontend project. It showcases travel destinations and tour packages with a consistent interface and client-side interactions.
 
