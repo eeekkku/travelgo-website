@@ -53,3 +53,17 @@ This is a static educational demo. The contact form does not send email or store
 ## Project status
 
 Academic frontend project. Before public distribution, verify the usage rights and attribution requirements of the included images.
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### Destinations
+![Destinations](screenshots/destinations.png)
+
+### Tours
+![Tours](screenshots/tours.png)
+
+### Contact Page
+![Contact Page](screenshots/contactpage.png)
